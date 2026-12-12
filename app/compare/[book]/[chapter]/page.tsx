@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const title = `${refLabel(name, +chapter)}, side by side`;
   return {
     title,
-    description: `Read ${refLabel(name, +chapter)} in two versions at once, verse by verse. Free, no account.`,
+    description: `Read ${refLabel(name, +chapter)} in two versions at once, verse by verse. Free to read.`,
     alternates: { canonical: `${SITE_URL}/web/${book}/${chapter}/` },
     robots: { index: false, follow: true },
   };

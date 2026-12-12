@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = pathBySlug(slug);
   if (!p) return {};
-  const description = `${p.question} Bible stories in plain words, one step at a time. Free, no account.`;
+  const description = `${p.question} Bible stories in plain words, one step at a time. Free to read.`;
   return {
     title: `${p.title}: Bible Stories in Plain Words`,
     description,

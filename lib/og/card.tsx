@@ -122,7 +122,7 @@ export async function shareCard(o: CardOpts) {
         <div style={{ display: "flex", marginTop: -16 }}><Band here={o.here} labels={o.bandLabels} /></div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 2 }}>
           <div style={{ display: "flex", fontFamily: "Lexend", fontWeight: 600, fontSize: 26, color: C.indigo }}>freescripture.org</div>
-          <div style={{ display: "flex", fontFamily: "Lexend", fontWeight: 600, fontSize: 22, color: C.faded }}>{o.where || "Free · No account · No ads"}</div>
+          <div style={{ display: "flex", fontFamily: "Lexend", fontWeight: 600, fontSize: 22, color: C.faded }}>{o.where || "Free to read · Open it and start"}</div>
         </div>
       </div>
     ),

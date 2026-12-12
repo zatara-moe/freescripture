@@ -83,7 +83,7 @@ export default function About() {
           on your own device and never sent to a server.
         </p>
         <p>
-          There are no ads and nothing for sale. This is a free tool, built the
+          Nothing here is for sale. This is a free tool, built the
           way the web used to work.
         </p>
 

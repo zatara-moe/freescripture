@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s | Free Scripture",
   },
   description:
-    "Bible stories explained in plain words, with the verse beside every paragraph. Plus the full Bible in four free translations. No account, no ads.",
+    "Bible stories explained in plain words, with the verse beside every paragraph. Plus the full Bible in four free translations.",
   icons: {
     icon: "/static/favicon.svg",
     apple: "/static/favicon.svg",
@@ -74,7 +74,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   url: "https://freescripture.org/",
                   name: "Free Scripture",
                   description:
-                    "Bible stories explained in plain words, one scene at a time, with the verse beside every paragraph. Plus the full Bible in four free translations: Berean Standard Bible, World English Bible, King James Version with Apocrypha, and Bible in Basic English. No ads, no account.",
+                    "Bible stories explained in plain words, one scene at a time, with the verse beside every paragraph. Plus the full Bible in four free translations: Berean Standard Bible, World English Bible, King James Version with Apocrypha, and Bible in Basic English.",
                   publisher: { "@id": "https://freescripture.org/#org" },
                   potentialAction: {
                     "@type": "SearchAction",
@@ -181,7 +181,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="hfa-rule"></div>
           <div className="hfa-mark">A <a href="https://hopeforamericans.net">Hope for Americans</a> tool</div>
           <div className="hfa-mark">Scripture for <a href="https://www.digitallutheranchurch.com">Digital Lutheran Church</a></div>
-          <div className="hfa-vision">Free to read. No ads, no accounts.</div>
+          <div className="hfa-vision">Free to read. Open it and start.</div>
         </footer>
 
         {/* Keyboard shortcuts overlay — closed by default, opened by

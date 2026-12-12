@@ -8,7 +8,7 @@ import { Dots } from "@/lib/Meta";
 export const metadata: Metadata = {
   title: "Bible timeline: the whole Bible story in time order",
   description:
-    "The Bible's story from the beginning to the first churches, drawn to scale in 4 parts. Key events, people, places, and every book, in plain words. Free, no account.",
+    "The Bible's story from the beginning to the first churches, drawn to scale in 4 parts. Key events, people, places, and every book, in plain words. Free to read.",
   alternates: { canonical: `${SITE_URL}/timeline/` },
   openGraph: { siteName: "Free Scripture",
     title: "Bible timeline | Free Scripture",

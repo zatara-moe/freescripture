@@ -3,7 +3,7 @@ import { shareCard, OG_SIZE, OG_TYPE } from "@/lib/og/card";
 
 export const size = OG_SIZE;
 export const contentType = OG_TYPE;
-export const alt = "Free Scripture: the Bible, one scene at a time. Bible stories in plain words, free with no account.";
+export const alt = "Free Scripture: the Bible, one scene at a time. Bible stories in plain words, free to read.";
 
 export default async function Image() {
   return shareCard({

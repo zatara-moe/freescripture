@@ -11,7 +11,7 @@ import { Dots, Chain, coverTitle } from "@/lib/Meta";
 export const metadata: Metadata = {
   title: { absolute: "Bible Stories Explained in Plain Words | Free Scripture" },
   description:
-    "Bible stories for adults, one scene at a time, with the verse beside every paragraph. Plus the full Bible in 4 free translations. No ads, no account.",
+    "Bible stories for adults, one scene at a time, with the verse beside every paragraph. Plus the full Bible in 4 free translations.",
   alternates: { canonical: `${SITE_URL}/` },
   openGraph: { siteName: "Free Scripture", title: "Bible Stories Explained in Plain Words", url: `${SITE_URL}/` },
 };
@@ -58,7 +58,7 @@ export default function Home() {
     <div className="home4">
       <section className="home4-hero" aria-labelledby="home-title">
         <div className="home4-hero__text">
-          <p className="ph-eyebrow"><Dots parts={["Free", "No account", "No ads"]} /></p>
+          <p className="ph-eyebrow"><Dots parts={["Free to read", "In plain words"]} /></p>
           <h1 className="home4-title ph-title ph-title--home" id="home-title">
             <span className="ph-line">Bible stories,</span> <span className="ph-line">one scene at a time</span>
           </h1>

@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const word = s.kind === "Story" ? "Explained" : "Meaning";
   const title = s.ref.startsWith(s.title) ? `${s.title} ${word}` : `${s.title} ${word} (${s.ref})`;
   const how = isSection(s) ? "section by section" : "one scene at a time";
-  const description = `${s.subtitle}${/[.?!]$/.test(s.subtitle) ? "" : "."} ${s.title} in plain words, ${how}, with every verse beside it. Free, no account.`;
+  const description = `${s.subtitle}${/[.?!]$/.test(s.subtitle) ? "" : "."} ${s.title} in plain words, ${how}, with every verse beside it. Free to read.`;
   return {
     title,
     description,

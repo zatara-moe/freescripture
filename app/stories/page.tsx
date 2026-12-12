@@ -9,7 +9,7 @@ import { Dots, Chain, coverTitle } from "@/lib/Meta";
 export const metadata: Metadata = {
   title: "Stories: Bible stories, parables, and verses in plain words",
   description:
-    "Bible stories, the parables of Jesus, and verses for how you feel, explained in plain words. Filter by feeling, kind, or length. Free, no account.",
+    "Bible stories, the parables of Jesus, and verses for how you feel, explained in plain words. Filter by feeling, kind, or length. Free to read.",
   alternates: { canonical: `${SITE_URL}/stories/` },
   openGraph: { siteName: "Free Scripture", images: [OG_DEFAULT],
     title: "Stories | Free Scripture",

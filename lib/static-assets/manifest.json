@@ -1,7 +1,7 @@
 {
   "name": "Free Scripture",
   "short_name": "Scripture",
-  "description": "Three translations of the Bible, free to read. No ads, no accounts, works offline.",
+  "description": "Bible stories in plain words and the full Bible in four translations, free to read. Works offline.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F0EFEA",
