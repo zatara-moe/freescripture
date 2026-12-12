@@ -10,6 +10,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { PARTS, ERAS, tlX } from "@/lib/timeline";
+import { LOGO_MARK } from "./logoMark";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_TYPE = "image/png";
@@ -49,15 +50,8 @@ export function clip(s: string, max: number) {
 function Logo() {
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-      <div style={{ width: 64, height: 64, borderRadius: 15, background: C.indigo, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <svg width="40" height="31" viewBox="0 0 26 20">
-          <path d="M13 3C11 1.5 8 0.5 5 0.5C3.5 0.5 2 0.8 1 1.3V16.5C2 16 3.5 15.7 5 15.7C8 15.7 11 16.7 13 18.5C15 16.7 18 15.7 21 15.7C22.5 15.7 24 16 25 16.5V1.3C24 0.8 22.5 0.5 21 0.5C18 0.5 15 1.5 13 3Z" fill={C.paper} />
-          <line x1="13" y1="3" x2="13" y2="18.5" stroke={C.indigo} strokeWidth="1.1" />
-          <line x1="16" y1="7" x2="22" y2="7" stroke={C.indigo} strokeWidth="1.1" />
-          <line x1="16" y1="10" x2="21" y2="10" stroke={C.indigo} strokeWidth="1.1" />
-          <line x1="16" y1="13" x2="20" y2="13" stroke={C.indigo} strokeWidth="1.1" />
-        </svg>
-      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
+      <img src={LOGO_MARK} width={68} height={68} />
       <div style={{ fontFamily: "Lexend", fontWeight: 600, fontSize: 34, color: C.ink, letterSpacing: -0.5 }}>Free Scripture</div>
     </div>
   );
