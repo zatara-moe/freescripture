@@ -179,7 +179,31 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </nav>
           <p className="hfa-madein">Made with <span className="hfa-heart" aria-hidden="true">&hearts;</span> in Flagstaff</p>
           <div className="hfa-rule"></div>
-          <div className="hfa-mark">A <a href="https://hopeforamericans.net">Hope for Americans</a> tool</div>
+          <div className="hfa-mark">
+            <a
+              href="https://davidzatara.com/"
+              rel="noopener"
+              aria-label="Built by David Zatara"
+              title="David Zatara"
+              style={{ color: "inherit", textDecoration: "none", whiteSpace: "nowrap" }}
+            >
+              Built by{" "}
+              <span
+                aria-hidden="true"
+                style={{
+                  display: "inline-block",
+                  width: "8.1em",
+                  height: "1.4em",
+                  margin: "-.3em 0 -.35em .15em",
+                  verticalAlign: "middle",
+                  background: "currentColor",
+                  forcedColorAdjust: "none",
+                  WebkitMask: "url(/static/david-zatara-signature.svg) center/contain no-repeat",
+                  mask: "url(/static/david-zatara-signature.svg) center/contain no-repeat",
+                }}
+              />
+            </a>
+          </div>
           <div className="hfa-mark">Scripture for <a href="https://www.digitallutheranchurch.com">Digital Lutheran Church</a></div>
           <div className="hfa-vision">Free to read. Open it and start.</div>
         </footer>
