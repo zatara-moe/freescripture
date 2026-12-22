@@ -7,6 +7,7 @@ import { Bands } from "@/lib/TimelineBands";
 import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/bible";
 import { Dots, Chain, coverTitle } from "@/lib/Meta";
+import { coverArt } from "@/lib/covers";
 
 export const metadata: Metadata = {
   title: { absolute: "Free Scripture: Bible Stories Explained in Plain Words" },
@@ -95,20 +96,29 @@ export default function Home() {
         </div>
         <div className="home-shelf">
           <ul className="shelf2__row home-shelf__row">
-            {shelf.map((c) => (
+            {shelf.map((c) => {
+              const art = coverArt(c.id.replace(/^story-/, ""));
+              return (
               <li key={c.id}>
-                <a className={`cover2 cover2--${c.kind.toLowerCase()}`} href={c.href}>
+                <a className={`cover2 cover2--${c.kind.toLowerCase()}${art ? " cover2--art" : ""}`} href={c.href}>
                   <span className="cover2__spine" aria-hidden="true"></span>
                   <span className="cover2__body">
-                    <span className="cover2__top"><span className="cover2__kind">{c.kind}</span></span>
-                    <span className="cover2__rule" aria-hidden="true"></span>
+                    {art ? (
+                      <img className="cover2__art" src={art} alt="" width={480} height={320} loading="lazy" decoding="async" />
+                    ) : (
+                      <>
+                        <span className="cover2__top"><span className="cover2__kind">{c.kind}</span></span>
+                        <span className="cover2__rule" aria-hidden="true"></span>
+                      </>
+                    )}
                     <span className={`cover2__title${coverTitle(c.title).small ? " cover2__title--sm" : ""}`}>{coverTitle(c.title).text}</span>
                     <span className="cover2__sub">{c.subtitle}</span>
                     <span className="cover2__time">{c.minutes ? `About ${c.minutes} min` : ""}</span>
                   </span>
                 </a>
               </li>
-            ))}
+              );
+            })}
           </ul>
           <div className="shelf2__ledge" aria-hidden="true"></div>
         </div>

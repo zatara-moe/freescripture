@@ -3823,3 +3823,10 @@ html[data-toc-on="p1"] [data-toc-link="p1"] .need-toc__ref, html[data-toc-on="p2
 .lookup-rail { grid-template-columns: minmax(0, 1fr); }
 .lookup-form__input { width: 100%; }
 .lookup-rail .lookup-form__go { width: auto; padding: 0 16px; }
+
+/* ---- painted story covers (home shelf) ---- */
+.cover2--art { height: 254px; }
+.cover2--art .cover2__body { padding-top: 0; }
+.cover2__art { display: block; flex: none; width: calc(100% + 21px); height: auto; aspect-ratio: 3 / 2; margin: 0 -11px 4px -10px; max-width: none; object-fit: cover; }
+.cover2--art .cover2__title { height: 40px; }
+@media (min-width: 1200px) { .cover2--art { height: 262px; } }
