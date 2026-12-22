@@ -73,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   "@id": "https://freescripture.org/#website",
                   url: "https://freescripture.org/",
                   name: "Free Scripture",
+                  alternateName: ["FreeScripture", "freescripture.org"],
                   description:
                     "Bible stories explained in plain words, one scene at a time, with the verse beside every paragraph. Plus the full Bible in four free translations: Berean Standard Bible, World English Bible, King James Version with Apocrypha, and Bible in Basic English.",
                   publisher: { "@id": "https://freescripture.org/#org" },
