@@ -9,11 +9,11 @@ import { SITE_URL } from "@/lib/bible";
 import { Dots, Chain, coverTitle } from "@/lib/Meta";
 
 export const metadata: Metadata = {
-  title: { absolute: "Bible Stories Explained in Plain Words | Free Scripture" },
+  title: { absolute: "Free Scripture: Bible Stories Explained in Plain Words" },
   description:
     "Bible stories for adults, one scene at a time, with the verse beside every paragraph. Plus the full Bible in 4 free translations.",
   alternates: { canonical: `${SITE_URL}/` },
-  openGraph: { siteName: "Free Scripture", title: "Bible Stories Explained in Plain Words", url: `${SITE_URL}/` },
+  openGraph: { siteName: "Free Scripture", title: "Free Scripture: Bible Stories Explained in Plain Words", url: `${SITE_URL}/` },
 };
 
 /* Home: an overview, not a set of doors.
