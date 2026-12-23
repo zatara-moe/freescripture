@@ -3864,6 +3864,8 @@ html { overflow-x: clip; }
 .site-footer .hfa-vision, .site-footer .hfa-mark { color: #c9c8e2; }
 /* run the footer color down behind the fixed tab bar */
 @media (max-width: 767.98px) { .site-footer { margin-bottom: calc(-72px - env(safe-area-inset-bottom)); } }
+/* phones: the start button sits above the four steps, so it is on the first screen */
+@media (max-width: 767.98px) { .start-card > .btn { order: 1; } .start-card__steps { order: 2; } }
 @media print { .scene, .site-footer::before { display: none; } }
 .home4-hero__text, .home4-hero__side { position: relative; z-index: 1; }
 .home4-hero .scene { margin-bottom: -28px; }
