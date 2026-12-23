@@ -66,6 +66,8 @@ export default function Home() {
           <p className="home4-lede ph-lede">Explained in plain words, with the Bible verse beside every paragraph. Start with a story you already know.</p>
         </div>
 
+        <div className="scene" aria-hidden="true"></div>
+
         <div className="home4-hero__side">
           <section className="next-step" data-home-next hidden aria-labelledby="next-title">
             <h2 className="home4-h2" id="next-title">Your next step</h2>
